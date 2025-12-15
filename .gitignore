@@ -1,0 +1,32 @@
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# local-only
+/local/
+/bots/ctrader.local/
+
+# Python template (venv)
+/services/ml/venv/
+__pycache__/
+*.pyc
+/services/ml/init_log.txt
+
+# Laravel
+/apps/api/vendor/
+/apps/api/.phpunit.result.cache
+/apps/api/storage/*.log
+/apps/api/storage/framework/cache/*
+/apps/api/storage/framework/sessions/*
+/apps/api/storage/framework/views/*
+
+# React
+/apps/web/node_modules/
+/apps/web/dist/
+/apps/web/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
